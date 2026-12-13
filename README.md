@@ -32,6 +32,9 @@ Desenvolvedor Backend | Kotlin, Java, Spring & AWS. Apaixonado por aprendizado c
   Função serverless desenvolvida com Kotlin e AWS Lambda.
 - [Api Spring com kotlin e Dynamodb](https://github.com/rafaelhop/aws-app-game-dynamodb)  
   API ou serviço backend desenvolvido com Spring Boot, Kotlin e Dynamodb.
+- [Deploy AWS com kotlin e Terraform](https://github.com/rafaelhop/terraform-deploy-aws})  
+  Deploy de api Kotlin e spring na Aws com terraform
+    
 
 ## 📊 Estatísticas
 
